@@ -1,0 +1,1106 @@
+[
+  {
+    "id": "CMP-20260315092231-847",
+    "reference": "REF-36989",
+    "pothole_id": "PTH-20260315092231-10-1",
+    "pothole_location": "NH-30 KM 10",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:22:32.526350",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.0,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:22:32.526350",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092245-539",
+    "reference": "REF-19152",
+    "pothole_id": "PTH-20260315092245-30-0",
+    "pothole_location": "NH-30 KM 30",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:22:46.952141",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 8.5,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:22:46.952141",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092250-915",
+    "reference": "REF-40845",
+    "pothole_id": "PTH-20260315092250-35-1",
+    "pothole_location": "NH-30 KM 35",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:22:52.255622",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:22:52.255622",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092259-601",
+    "reference": "REF-42827",
+    "pothole_id": "PTH-20260315092259-45-0",
+    "pothole_location": "NH-30 KM 45",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:23:00.256734",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:00.256734",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092307-181",
+    "reference": "REF-25063",
+    "pothole_id": "PTH-20260315092307-55-1",
+    "pothole_location": "NH-30 KM 55",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:23:08.078041",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.1,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:08.078041",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092311-748",
+    "reference": "REF-43835",
+    "pothole_id": "PTH-20260315092311-60-0",
+    "pothole_location": "NH-30 KM 60",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:23:13.612349",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:13.612349",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092316-204",
+    "reference": "REF-14131",
+    "pothole_id": "PTH-20260315092316-65-1",
+    "pothole_location": "NH-30 KM 65",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:23:17.901918",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.5,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:17.901918",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092321-981",
+    "reference": "REF-14804",
+    "pothole_id": "PTH-20260315092321-70-0",
+    "pothole_location": "NH-30 KM 70",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:23:22.651690",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:22.651690",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092336-198",
+    "reference": "REF-25196",
+    "pothole_id": "PTH-20260315092336-90-0",
+    "pothole_location": "NH-30 KM 90",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:23:37.291148",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:37.291148",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092344-235",
+    "reference": "REF-87090",
+    "pothole_id": "PTH-20260315092344-100-1",
+    "pothole_location": "NH-30 KM 100",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:23:45.470249",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:45.471299",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092348-512",
+    "reference": "REF-30415",
+    "pothole_id": "PTH-20260315092348-105-4",
+    "pothole_location": "NH-30 KM 105",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:23:49.986382",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.2,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:49.987431",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092353-365",
+    "reference": "REF-37231",
+    "pothole_id": "PTH-20260315092353-110-0",
+    "pothole_location": "NH-30 KM 110",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:23:55.615232",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:23:55.615232",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092412-408",
+    "reference": "REF-94296",
+    "pothole_id": "PTH-20260315092412-5-0",
+    "pothole_location": "NH-53 KM 5",
+    "district": "Durg",
+    "timestamp": "2026-03-15T09:24:13.739202",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:24:13.739202",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092431-635",
+    "reference": "REF-60730",
+    "pothole_id": "PTH-20260315092431-30-1",
+    "pothole_location": "NH-53 KM 30",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:24:32.509783",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:24:32.510811",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092439-970",
+    "reference": "REF-16032",
+    "pothole_id": "PTH-20260315092439-40-0",
+    "pothole_location": "NH-53 KM 40",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:24:40.907285",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:24:40.907285",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092444-751",
+    "reference": "REF-73023",
+    "pothole_id": "PTH-20260315092444-45-1",
+    "pothole_location": "NH-53 KM 45",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:24:45.259400",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.7,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:24:45.259400",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315092452-646",
+    "reference": "REF-71307",
+    "pothole_id": "PTH-20260315092452-55-1",
+    "pothole_location": "NH-53 KM 55",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:24:53.196370",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:24:53.197424",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093711-644",
+    "reference": "REF-56972",
+    "pothole_id": "PTH-20260315093711-5-1",
+    "pothole_location": "NH-30 KM 5",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:37:12.526959",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.6,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:37:12.526959",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093719-194",
+    "reference": "REF-74690",
+    "pothole_id": "PTH-20260315093719-15-1",
+    "pothole_location": "NH-30 KM 15",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:37:20.473175",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.7,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:37:20.473175",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093724-912",
+    "reference": "REF-35969",
+    "pothole_id": "PTH-20260315093724-20-3",
+    "pothole_location": "NH-30 KM 20",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:37:25.834083",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:37:25.834083",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093729-861",
+    "reference": "REF-16555",
+    "pothole_id": "PTH-20260315093729-25-1",
+    "pothole_location": "NH-30 KM 25",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:37:30.168643",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.7,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:37:30.168643",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093747-735",
+    "reference": "REF-34728",
+    "pothole_id": "PTH-20260315093747-50-1",
+    "pothole_location": "NH-30 KM 50",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:37:48.966722",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.5,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:37:48.966722",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093752-357",
+    "reference": "REF-69542",
+    "pothole_id": "PTH-20260315093752-55-1",
+    "pothole_location": "NH-30 KM 55",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T09:37:54.515460",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:37:54.515460",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093805-622",
+    "reference": "REF-52004",
+    "pothole_id": "PTH-20260315093805-70-0",
+    "pothole_location": "NH-30 KM 70",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:38:06.789253",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:38:06.789253",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093818-465",
+    "reference": "REF-83503",
+    "pothole_id": "PTH-20260315093818-85-1",
+    "pothole_location": "NH-30 KM 85",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:38:19.003753",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.3,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:38:19.003753",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093829-678",
+    "reference": "REF-53178",
+    "pothole_id": "PTH-20260315093829-100-0",
+    "pothole_location": "NH-30 KM 100",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:38:30.900660",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.3,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:38:30.900660",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093834-794",
+    "reference": "REF-89150",
+    "pothole_id": "PTH-20260315093834-105-0",
+    "pothole_location": "NH-30 KM 105",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:38:35.467717",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 8.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:38:35.468765",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093839-552",
+    "reference": "REF-41947",
+    "pothole_id": "PTH-20260315093839-110-3",
+    "pothole_location": "NH-30 KM 110",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:38:40.062962",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.7,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:38:40.062962",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093921-844",
+    "reference": "REF-79813",
+    "pothole_id": "PTH-20260315093921-5-1",
+    "pothole_location": "NH-130 KM 5",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:39:23.449303",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.6,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:39:23.450323",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093930-613",
+    "reference": "REF-29217",
+    "pothole_id": "PTH-20260315093930-15-1",
+    "pothole_location": "NH-130 KM 15",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:39:32.177894",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.5,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:39:32.177894",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315093953-909",
+    "reference": "REF-17773",
+    "pothole_id": "PTH-20260315093953-40-0",
+    "pothole_location": "NH-130 KM 40",
+    "district": "Bilaspur",
+    "timestamp": "2026-03-15T09:39:54.753851",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.5,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:39:54.753851",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315094009-698",
+    "reference": "REF-15998",
+    "pothole_id": "PTH-20260315094009-60-0",
+    "pothole_location": "NH-130 KM 60",
+    "district": "Korea",
+    "timestamp": "2026-03-15T09:40:10.197679",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 8.2,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:40:10.197679",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315094020-525",
+    "reference": "REF-94939",
+    "pothole_id": "PTH-20260315094020-75-1",
+    "pothole_location": "NH-130 KM 75",
+    "district": "Korea",
+    "timestamp": "2026-03-15T09:40:21.606217",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:40:21.606217",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315094038-609",
+    "reference": "REF-25175",
+    "pothole_id": "PTH-20260315094038-95-4",
+    "pothole_location": "NH-130 KM 95",
+    "district": "Korea",
+    "timestamp": "2026-03-15T09:40:40.948711",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:40:40.948711",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315094044-363",
+    "reference": "REF-45617",
+    "pothole_id": "PTH-20260315094044-100-1",
+    "pothole_location": "NH-130 KM 100",
+    "district": "Korea",
+    "timestamp": "2026-03-15T09:40:45.798878",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:40:45.798878",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315094053-610",
+    "reference": "REF-22126",
+    "pothole_id": "PTH-20260315094053-110-1",
+    "pothole_location": "NH-130 KM 110",
+    "district": "Korea",
+    "timestamp": "2026-03-15T09:40:54.015241",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.3,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:40:54.015241",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315094109-869",
+    "reference": "REF-52902",
+    "pothole_id": "PTH-20260315094109-130-0",
+    "pothole_location": "NH-130 KM 130",
+    "district": "Korea",
+    "timestamp": "2026-03-15T09:41:10.796746",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:41:10.796746",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315094114-276",
+    "reference": "REF-83810",
+    "pothole_id": "PTH-20260315094114-135-0",
+    "pothole_location": "NH-130 KM 135",
+    "district": "Korea",
+    "timestamp": "2026-03-15T09:41:15.520338",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.3,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T09:41:15.520338",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315100507-984",
+    "reference": "REF-78246",
+    "pothole_id": "PTH-20260315100507-5-1",
+    "pothole_location": "NH-53 KM 5",
+    "district": "Durg",
+    "timestamp": "2026-03-15T10:05:08.390858",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.8,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:05:08.390858",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315100511-259",
+    "reference": "REF-73449",
+    "pothole_id": "PTH-20260315100511-10-0",
+    "pothole_location": "NH-53 KM 10",
+    "district": "Durg",
+    "timestamp": "2026-03-15T10:05:12.908634",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.1,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:05:12.908634",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315100522-759",
+    "reference": "REF-15740",
+    "pothole_id": "PTH-20260315100522-20-0",
+    "pothole_location": "NH-53 KM 20",
+    "district": "Durg",
+    "timestamp": "2026-03-15T10:05:24.045316",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 8.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:05:24.045316",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315100534-773",
+    "reference": "REF-49880",
+    "pothole_id": "PTH-20260315100534-35-1",
+    "pothole_location": "NH-53 KM 35",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T10:05:35.086331",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.9,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:05:35.086331",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315100545-655",
+    "reference": "REF-58144",
+    "pothole_id": "PTH-20260315100545-40-4",
+    "pothole_location": "NH-53 KM 40",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T10:05:46.341899",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 6.7,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:05:46.341899",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315100550-362",
+    "reference": "REF-62673",
+    "pothole_id": "PTH-20260315100550-45-0",
+    "pothole_location": "NH-53 KM 45",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T10:05:51.063454",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:05:51.063454",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315100557-316",
+    "reference": "REF-36621",
+    "pothole_id": "PTH-20260315100557-55-0",
+    "pothole_location": "NH-53 KM 55",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T10:05:58.840131",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.1,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:05:58.840131",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315105227-251",
+    "reference": "REF-75127",
+    "pothole_id": "PTH-20260315105227-30-1",
+    "pothole_location": "NH-53 KM 30",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T10:52:28.411003",
+    "portal": "CPGRAMS (Central)",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 8.0,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:52:28.411003",
+        "action": "filed",
+        "message": "Complaint filed with CPGRAMS (Central)"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315105239-501",
+    "reference": "REF-87553",
+    "pothole_id": "PTH-20260315105239-40-0",
+    "pothole_location": "NH-53 KM 40",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T10:52:40.797788",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 7.1,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:52:40.797788",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  },
+  {
+    "id": "CMP-20260315105249-597",
+    "reference": "REF-84951",
+    "pothole_id": "PTH-20260315105249-50-0",
+    "pothole_location": "NH-53 KM 50",
+    "district": "Raipur",
+    "timestamp": "2026-03-15T10:52:50.633930",
+    "portal": "NHAI Portal",
+    "status": "submitted",
+    "current_status": "filed",
+    "message": "Complaint registered and forwarded to concerned department",
+    "days_pending": 0,
+    "severity": "High",
+    "risk_score": 8.4,
+    "escalation_level": 0,
+    "history": [
+      {
+        "date": "2026-03-15T10:52:50.633930",
+        "action": "filed",
+        "message": "Complaint filed with NHAI Portal"
+      }
+    ]
+  }
+]
